@@ -14,7 +14,7 @@ const app = createApp({
   solanaRpcUrl: process.env.SOLANA_RPC_URL,
   solanaDevnetRpcUrl: process.env.SOLANA_DEVNET_RPC_URL,
   jupiterApiBase: process.env.JUPITER_API_BASE,
-  publicBaseUrl: process.env.PUBLIC_BASE_URL ?? `http://localhost:${port}`,
+  publicBaseUrl: process.env.PUBLIC_BASE_URL ?? process.env.RENDER_EXTERNAL_URL ?? `http://localhost:${port}`,
   openaiApiKey: process.env.OPENAI_API_KEY,
   openaiBaseUrl: process.env.OPENAI_BASE_URL,
   openaiModel: process.env.OPENAI_MODEL,
