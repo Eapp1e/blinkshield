@@ -1,6 +1,7 @@
 # BlinkShield — AI Pre-Swap Token Guardian & Protective Solana Blink
 
 > **Built for [Long Tail: A Solana Hackathon](https://superteam.fun/earn/hackathon/long-tail) (`Consumer Apps` Track) · Built Dec 13–15, 2026**  
+> **Live App & Blink Endpoint:** https://blinkshield.onrender.com  
 > **Market, token, OHLCV, and onchain pool data powered by [CoinGecko API](https://www.coingecko.com?utm_source=blinkshield&utm_medium=referral).**
 
 **BlinkShield** protects everyday Solana users *before* they sign a swap. Paste any Solana token mint or symbol (or open a shareable **Solana Blink** URL), and BlinkShield cross-checks **CoinGecko market/pool data**, **Solana RPC Mint & Token-2022 authorities**, and **live Jupiter forward + reverse swap routes**—translating everything into a 0–100 traffic-light verdict (`SAFE` / `CAUTION` / `DANGER`), a zero-jargon beginner checklist, a grounded AI Q&A copilot, and a protected Blink swap card.
