@@ -1,0 +1,19 @@
+{
+  "name": "blinkshield",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BlinkShield — AI-powered Solana pre-swap safety scanner, plain-English copilot, and protective Solana Blink powered by CoinGecko API and live on-chain verification.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @blinkshield/api --filter @blinkshield/web dev",
+    "build": "pnpm --filter @blinkshield/core build && pnpm --filter @blinkshield/api build && pnpm --filter @blinkshield/web build",
+    "start": "pnpm --filter @blinkshield/api start",
+    "test": "pnpm --filter @blinkshield/core test && pnpm --filter @blinkshield/api test",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
